@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: font1;
+  src: url("/Fonts/poppins-latin-400-normal-cpxAROuN\ \(1\).woff2");
+}
+
+@theme {
+  --color-primary: #FF6900;
+  --color-secondary: #FF781A;
+  --color-light: #fbfbfb;
+  --color-dark: black;
+  --animate-fade-up: fade-up 0.9s ease-out forwards;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
